@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  background: white;
+  color: #0070f3;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px 20px;
+}
+
+.card {
+  width: 220px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* About */
+.about {
+  background: #f4f4f4;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* CTA */
+.cta {
+  background: #0070f3;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cta button {
+  margin-top: 15px;
+  padding: 12px 24px;
+  border: none;
+  background: white;
+  color: #0070f3;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
